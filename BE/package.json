@@ -1,0 +1,35 @@
+{
+  "name": "school-equipment-supplies-management-be",
+  "version": "1.0.0",
+  "description": "Enterprise RESTful API cho Hệ thống Quản lý Thiết bị, Vật tư Trường học (Node.js, Express, Sequelize, MySQL)",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "school-management",
+    "equipment",
+    "supplies",
+    "inventory",
+    "express",
+    "sequelize",
+    "mysql"
+  ],
+  "author": "Principal Backend Architect",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.12.0",
+    "sequelize": "^6.37.5"
+  }
+}
+
